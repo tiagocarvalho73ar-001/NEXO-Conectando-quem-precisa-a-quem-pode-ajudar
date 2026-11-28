@@ -1,0 +1,6 @@
+{
+  "name": "NEXO - Monitoria Escolar",
+  "description": "Plataforma de conexão acadêmica e monitoria escolar com perfis para estudantes, monitores, professores e coordenação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

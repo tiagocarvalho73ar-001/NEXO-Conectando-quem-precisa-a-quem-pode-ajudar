@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nexo-navy: #163B65;
+  --color-nexo-blue: #2878C8;
+  --color-nexo-light: #EAF3FC;
+  --color-nexo-gray: #64748B;
+  --color-nexo-green: #16A36A;
+  --color-nexo-red: #DC4545;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F8FAFC;
+  color: #1E293B;
+}
